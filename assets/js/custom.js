@@ -1,5 +1,6 @@
-// const name = "Arafat";
+// variable;---------------
 
+// const name = "Arafat";
 // let nm = "Mariam";
 // nm = "Ahmad";
 // nm = "Mariam";
@@ -9,6 +10,8 @@
 
 // console.log(name);
 // console.log(nm);
+
+// multifly;---------------
 
 // const five = 5;
 // const fiftyFive = 57;
@@ -21,23 +24,20 @@
 // console.log(number);
 // console.log(typeof number);
 
+// disscount;---------------
+
 // let price = 22;
 // let quantity = 5;
 // let disscount = 5;
-
 // let total = price * quantity - disscount;
-
 // console.log(total);
-
 // let number = 45;
 // number += 5;
 // console.log(number);
-
 // const name = "Arafat";
 // const age = 22;
 // const country = "Bangladesh";
 // const isStudent = true;
-
 // console.log("Name : ", name);
 // console.log("Age :", age);
 // console.log("Country :", country);
@@ -45,6 +45,8 @@
 
 // const a = 44;
 // const b = 66;
+
+// if-------else---------------
 
 // if (a > b) {
 //   console.log("A is bigg");
@@ -64,6 +66,8 @@
 //   console.log("Faill");
 // }
 
+// disscount;---------------
+
 // const totalAmount = 5000;
 
 // if (totalAmount > 3000) {
@@ -72,6 +76,8 @@
 //   const payment = totalAmount - discountAmount;
 //   console.log(payment);
 // }
+
+// ternary;---------------
 
 // const tk = 10000;
 // tk >= 2000 ? console.log("Rich") : console.log("Poor");
@@ -93,11 +99,56 @@
 //   console.log("No");
 // }
 
-const name = "Ahmad";
-const age = 22;
+// const name = "Ahmad";
+// const age = 22;
 
-if (name && age) {
-  console.log("Yes");
-} else {
-  console.log("No");
+// if (name && age) {
+//   console.log("Yes");
+// } else {
+//   console.log("No");
+// }
+
+// for------- loop---------------
+
+// let num = 3;
+// for (let i = 1; i <= 10; i++) {
+//   if (i === 5) {
+//     continue;
+//   }
+//   console.log(i);
+// }
+
+// let num = 3;
+// for (let i = 1; i <= 10; i++) {
+//   if (i % 2 === 0) {
+//     continue;
+//   }
+//   console.log(i);
+// }
+
+// while------loop---------------
+
+// let i = 0;
+// while (i <= 50) {
+//   console.log(i);
+//   i++;
+// }
+let sum = 0;
+let i = 1;
+
+while (i <= 22) {
+  if (i % 2 === 0) {
+    sum = sum + i;
+  }
+
+  i++;
 }
+
+console.log(sum);
+// do-while------loop---------------
+
+// let i = 0;
+// do {
+//   console.log(i);
+//   i++;
+// } while (i > 8);
