@@ -36,3 +36,14 @@
 // for (let i = 0; i < names.length; i++) {
 //   console.log("value of", i);
 // }
+
+// const number = [42, 67, 88, 99, 245, 456];
+
+// for (let i = number.length - 1; i >= 0; i--) {
+//   console.log(i, number[i]);
+// }
+
+// --------reverse---------------
+// const number = [42, 67, 88, 99, 245, 456];
+
+// console.log(number.reverse());
