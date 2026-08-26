@@ -117,7 +117,7 @@
 // console.log(stri(str));
 // console.log(stri("My mom is sweet"));
 
-const numbers = [1, 6, 4, 9, 2, 13, 57];
+// const numbers = [1, 6, 4, 9, 2, 13, 57];
 // let sum = 0;
 
 // for (let i = 0; i < numbers.length; i++) {
@@ -169,3 +169,74 @@ const numbers = [1, 6, 4, 9, 2, 13, 57];
 
 // console.log(checkGreaterNum(array, 40));
 // console.log(checkGreaterNum([12, 22, 33, 11, 21, 10, 1, 65, 686, 49], 30));
+
+// let arafat = {
+//   name: "Arafat",
+//   child: "Abdullah",
+//   wife: "Mariam",
+//   everyone: 7,
+//   age: 22,
+// };
+
+// console.log(arafat.name);
+// console.log(arafat["name"]);
+
+// function obj(arafat) {
+//   for (let object in arafat) {
+//     console.log(object);
+//   }
+
+//   for (let object in arafat) {
+//     console.log(arafat[object]);
+//   }
+//   for (let object in arafat) {
+//     console.log(object, ":", arafat[object]);
+//   }
+
+//   let objCount = Object.keys(arafat).length;
+//   console.log("Total Properties :", objCount);
+
+//   let hasOwnProperty = arafat.hasOwnProperty("email");
+//   console.log("Has email :", hasOwnProperty);
+// }
+
+// obj(arafat);
+
+// const array = [1, 2, 34, 56, 77, 87, 99];
+// const sumOfEven = [];
+// let sum = 0;
+
+// for (let num = 0; num < array.length; num++) {
+//   if (array[num] % 2 === 0) {
+//     sumOfEven.push(array[num]);
+//     sum = sum + array[num];
+//   }
+// }
+
+// console.log(sumOfEven, sum);
+
+// const array = [1, 2, 34, 56, 77, 87, 99];
+// const allEvenNumbers = [];
+
+// function evenNumbers(array) {
+//   for (let i = 0; i < array.length; i++) {
+//     if (array[i] % 2 === 0) {
+//       allEvenNumbers.push(array[i]);
+//     }
+//   }
+//   return allEvenNumbers;
+// }
+
+// function sumOfEven(allEvenNumbers) {
+//   let sum = 0;
+//   for (let num of allEvenNumbers) {
+//     sum = sum + num;
+//   }
+
+//   return sum;
+// }
+
+// const even = evenNumbers(array);
+// console.log(even);
+
+// console.log(sumOfEven(allEvenNumbers));
